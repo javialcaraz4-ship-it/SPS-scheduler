@@ -144,6 +144,7 @@ export const coaches: Coach[] = [
   { id: 'co_jamaal',  name: 'Jamaal', email: '', phone: '', sports: ['Soccer'], availability: '', payRate: 75, active: true, inviteStatus: 'Not Invited', passwordSet: false },
   { id: 'co_camryn',  name: 'Camryn', email: '', phone: '', sports: ['Soccer'], availability: '', payRate: 75, active: true, inviteStatus: 'Not Invited', passwordSet: false },
   { id: 'co_jd',  name: 'JD', email: '', phone: '', sports: ['Soccer'], availability: '', payRate: 75, active: true, inviteStatus: 'Not Invited', passwordSet: false },
+  { id: 'co_noelle', name: 'Noelle', email: '', phone: '', sports: ['Volleyball'], availability: '', payRate: 60, active: true, inviteStatus: 'Not Invited', passwordSet: false },
   { id: 'co_emma',    name: 'Emma',    email: '', phone: '', sports: ['Basketball'],          availability: '', payRate: 20, active: true, inviteStatus: 'Not Invited', passwordSet: false },
 ];
 
@@ -293,7 +294,9 @@ const rawShifts: Shift[] = [
   ...expandShifts({ schoolId: 'sc_whiteoaks', coachId: coachId('Jamaal'), sport: 'Soccer', dayOfWeek: 'Monday', startDate: '2026-12-14', endDate: '2026-12-14', startTime: '2:40pm', endTime: '3:40pm', noClass: '', payRate: 75, notes: 'Materials at his door for Camryn to pick up after.' }),
   ...expandShifts({ schoolId: 'sc_lakeside', coachId: coachId('Camryn'), sport: 'Soccer', dayOfWeek: 'Monday', startDate: '2026-12-14', endDate: '2026-12-14', startTime: '2:40pm', endTime: '3:40pm', noClass: '', payRate: 95, notes: 'Last class. Picks up materials from Jamaal after White Oaks.' }),
   ...expandShifts({ schoolId: 'sc_beach', coachId: coachId('Mohamed'), sport: 'Soccer', dayOfWeek: 'Wednesday', startDate: '2026-12-16', endDate: '2026-12-16', startTime: '1:45pm', endTime: '3:00pm', noClass: '', payRate: 60, notes: 'First week at Beach. Balls being sent to his place. Pay assumed at Caleb rate.' }),
-  ...expandShifts({ schoolId: 'sc_havens', coachId: coachId('Bella'), sport: 'Volleyball', dayOfWeek: 'Wednesday', startDate: '2026-12-16', endDate: '2027-02-10', startTime: '2:00pm', endTime: '3:00pm', noClass: '12/23, 12/30', payRate: 60, notes: 'Pay assumed, pending confirmation. On campus by 1:45 PM.' }),
+  ...expandShifts({ schoolId: 'sc_havens', coachId: coachId('Bella'), sport: 'Volleyball', dayOfWeek: 'Wednesday', startDate: '2026-12-16', endDate: '2027-02-10', startTime: '2:00pm', endTime: '3:00pm', noClass: '12/16, 12/23, 12/30', payRate: 60, notes: 'Pay assumed, pending confirmation. On campus by 1:45 PM.' }),
+  // Bella out 12/16 only; Noelle covers (no iMessage) per Javi Dec 13. Pay assumed
+  ...expandShifts({ schoolId: 'sc_havens', coachId: coachId('Noelle'), sport: 'Volleyball', dayOfWeek: 'Wednesday', startDate: '2026-12-16', endDate: '2026-12-16', startTime: '2:00pm', endTime: '3:00pm', noClass: '', payRate: 60, notes: 'No iMessage. On campus by 1:45 PM. Pay assumed.' }),
   ...expandShifts({ schoolId: 'sc_oakknoll', coachId: coachId('Bryce'), sport: 'Basketball', dayOfWeek: 'Wednesday', startDate: '2026-12-16', endDate: '2026-12-16', startTime: '3:00pm', endTime: '4:00pm', noClass: '', payRate: 75, notes: 'Pay assumed at the slot rate.' }),
   ...expandShifts({ schoolId: 'sc_ycis', coachId: coachId('Camryn'), sport: 'Soccer', dayOfWeek: 'Wednesday', startDate: '2026-12-16', endDate: '2026-12-16', startTime: '3:30pm', endTime: '4:30pm', noClass: '', payRate: 95, notes: 'Pay assumed at his Lakeside rate.' }),
   ...expandShifts({ schoolId: 'sc_ycis', coachId: coachId('JD'), sport: 'Soccer', dayOfWeek: 'Wednesday', startDate: '2026-12-16', endDate: '2026-12-16', startTime: '3:30pm', endTime: '4:30pm', noClass: '', payRate: 80, notes: 'No direct number: on a group chat with Petr and another coach. Pay assumed.' }),
